@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aireal Agent Excellence"
+  short_description: "Evidence-first coding, triage, and migration workflows"
+  default_prompt: "Use $aireal-agent-excellence to investigate, plan, verify, and review this engineering task with evidence."
